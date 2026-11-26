@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+# Local data (the real library lives in $XDG_DATA_HOME/ds-archive, not in the repo)
+*.db
+*.db-wal
+*.db-shm
+.env
